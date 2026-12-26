@@ -1,16 +1,5 @@
 {
-"id": "https://haya-malak.github.io/Duaa/",
-"name": "أدعية من الكتاب وصحيح السنة",
-"short_name": "أدعية",
-"description": "كتاب أدعية من الكتاب وصحيح السنة مع البحث والمفضلة والمسبحة الإلكترونية - من تصميم هيا وملك",
-"start_url": "./index.html",
-"scope": "./",
-"display": "standalone",
-"orientation": "portrait",
-"background_color": "#FBF7F5",
-"theme_color": "#9E7672",
-"lang": "ar",
-"dir": "rtl",
+// ... existing code ...
 "icons": [
 {
 "src": "./icon-192.png",
@@ -23,6 +12,22 @@
 "sizes": "512x512",
 "type": "image/png",
 "purpose": "any maskable"
+}
+],
+"screenshots": [
+{
+"src": "./screenshot-mobile.png",
+"sizes": "540x960",
+"type": "image/png",
+"form_factor": "narrow",
+"label": "صفحة الأدعية على الهاتف"
+},
+{
+"src": "./screenshot-desktop.png",
+"sizes": "1280x720",
+"type": "image/png",
+"form_factor": "wide",
+"label": "صفحة الأدعية على الحاسوب"
 }
 ]
 }
