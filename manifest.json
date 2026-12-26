@@ -29,14 +29,14 @@
 "screenshots": [
 {
 "src": "./screenshot-mobile.png",
-"sizes": "540x960",
+"sizes": "589x960",
 "type": "image/png",
 "form_factor": "narrow",
 "label": "صفحة الأدعية على الهاتف"
 },
 {
 "src": "./screenshot-desktop.png",
-"sizes": "1280x720",
+"sizes": "1461x721",
 "type": "image/png",
 "form_factor": "wide",
 "label": "صفحة الأدعية على الحاسوب"
