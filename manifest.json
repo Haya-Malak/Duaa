@@ -1,5 +1,17 @@
 {
-// ... existing code ...
+"id": "/Duaa/",
+"name": "أدعية من الكتاب وصحيح السنة",
+"short_name": "أدعية",
+"description": "كتاب أدعية من الكتاب وصحيح السنة مع البحث والمفضلة والمسبحة الإلكترونية - من تصميم هيا وملك",
+"lang": "ar",
+"dir": "rtl",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"orientation": "portrait",
+"background_color": "#FBF7F5",
+"theme_color": "#9E7672",
+"categories": ["books", "lifestyle", "education"],
 "icons": [
 {
 "src": "./icon-192.png",
